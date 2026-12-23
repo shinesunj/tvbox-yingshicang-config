@@ -1,0 +1,37 @@
+name: Update TVBox Sources Status
+
+on:
+  schedule:
+    # 每 6 小时自动检测一次（UTC 时间，对应北京时间 02:00 / 08:00 / 14:00 / 20:00）
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  check-and-update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Run source health check
+        run: node scripts/check_sources.mjs
+
+      - name: Commit and push updated README
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: 自动更新影视仓/TVBox源测活状态"
+            git push
+          else
+            echo "No changes to commit."
+          fi
