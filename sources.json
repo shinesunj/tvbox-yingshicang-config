@@ -1,9 +1,21 @@
 [
   {
-    "name": "小盒子",
+    "name": "拾光多仓",
+    "type": "多仓",
+    "url": "http://xmbjm.fh4u.org/dc.txt",
+    "note": "热门影视仓多仓合集，内置多套主流线路"
+  },
+  {
+    "name": "小盒子（多仓）",
+    "type": "多仓",
+    "url": "http://xhztv.top/dc",
+    "note": "小盒子多仓接口，适合影视仓一次导入"
+  },
+  {
+    "name": "唐门",
     "type": "单仓",
-    "url": "http://xhztv.top/xhz",
-    "note": "热门单仓线路，资源全、更新勤"
+    "url": "https://9280.kstore.vip/aiwex.json",
+    "note": "HTTPS 极速响应单仓，资源更新勤"
   },
   {
     "name": "小马",
@@ -15,6 +27,6 @@
     "name": "小盒子4K",
     "type": "单仓",
     "url": "http://xhztv.top/4k.json",
-    "note": "更新较快，适合日常备用"
+    "note": "主打 4K 高画质线路，适合大屏备用"
   }
 ]
