@@ -18,10 +18,10 @@
     "note": "HTTPS 极速响应单仓，资源更新勤"
   },
   {
-    "name": "小马",
+    "name": "挺好分享",
     "type": "单仓",
-    "url": "https://szyyds.cn/tv/x.json",
-    "note": "老牌稳定单仓，适合电视端日常观影"
+    "url": "http://ztha.top/TVBox/thdjk.json",
+    "note": "活跃单仓接口，内置独立 spider 与日常影视线路"
   },
   {
     "name": "小盒子4K",
